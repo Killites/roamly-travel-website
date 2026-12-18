@@ -1,0 +1,940 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F0E7;
+    color: #172C27;
+    font-family: Georgia, serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+}
+
+header h2 {
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #172C27;
+    font-size: 14px;
+}
+
+button {
+    background-color: #172C27;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.subtitle {
+    color: #A58B61;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 85px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 480px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+/* Explore Destinations Section */
+
+.destinations {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.destinations h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 45px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    text-align: left;
+    padding-bottom: 25px;
+    overflow: hidden;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    font-size: 23px;
+    margin: 20px 15px 10px;
+}
+
+.destination-card p {
+    color: #777;
+    margin: 0 15px 20px;
+    line-height: 1.5;
+}
+
+.destination-card a {
+    color: #172C27;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.destination-card a:hover {
+    color: #B69A70;
+}
+/* Japan Travel Guide */
+
+.japan-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.japan-hero h1 {
+    font-size: clamp(45px, 7vw, 80px);
+    margin-bottom: 20px;
+}
+
+.japan-hero p {
+    line-height: 1.8;
+}
+
+.japan-guide {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.japan-guide h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.japan-guide > p:not(.subtitle) {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.japan-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.japan-facts div {
+    background: white;
+    padding: 30px 15px;
+}
+
+.japan-facts h3 {
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #172C27;
+    color: white;
+}
+/* Japan Places */
+
+.japan-places {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.japan-places h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.places-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.place-card {
+    background: white;
+    text-align: left;
+    padding-bottom: 20px;
+}
+
+.place-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.place-card h3 {
+    margin: 18px 15px 10px;
+    font-size: 23px;
+}
+
+.place-card p {
+    margin: 0 15px;
+    color: #777;
+    line-height: 1.6;
+}
+/* Japanese Food */
+
+.japan-food {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #eee9df;
+}
+
+.japan-food h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.food-intro {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    text-align: left;
+    padding-bottom: 20px;
+}
+
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    font-size: 23px;
+    margin: 18px 15px 10px;
+}
+
+.food-card p {
+    color: #777;
+    margin: 0 15px;
+    line-height: 1.6;
+}
+/* Japan Seasons */
+
+.japan-season {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.japan-season h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.season-intro {
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.season-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.season-card {
+    background: #fff;
+    padding: 35px 20px;
+    border: 1px solid #e8e2d7;
+}
+
+.season-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.season-card p {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+/* Japan Trip Planner */
+
+.trip-planner {
+    padding: 80px 7%;
+    text-align: center;
+    background: #eee9df;
+}
+
+.trip-planner h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.planner-intro {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.duration-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.duration-btn {
+    background: #172C27;
+    color: white;
+    padding: 14px 30px;
+    border: 1px solid #172C27;
+    cursor: pointer;
+}
+
+.duration-btn:hover,
+.duration-btn.active {
+    background: #B69A70;
+    border-color: #B69A70;
+}
+
+#itinerary-result {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#itinerary-result h3 {
+    margin-bottom: 15px;
+}
+/* =================================
+   ROAMLY - WISHLIST
+================================= */
+
+.wishlist-item {
+    background: white;
+    width: 250px;
+    overflow: hidden;
+    border: 1px solid #e8e2d7;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.wishlist-item:hover {
+    transform: translateY(-8px);
+}
+
+.wishlist-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.wishlist-item h3 {
+    margin: 18px 15px;
+    font-size: 23px;
+}
+
+.wishlist-item a {
+    display: inline-block;
+    margin: 0 15px 20px;
+    color: #172C27;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.wishlist-item a:hover {
+    color: #B69A70;
+}
+/* ITALY HERO */
+
+.italy-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.italy-hero h1 {
+    font-size: clamp(45px, 7vw, 80px);
+    margin-bottom: 20px;
+}
+
+.italy-hero p {
+    line-height: 1.8;
+}
+.italy-guide {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.italy-guide h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.italy-guide > p:not(.subtitle) {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.italy-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.italy-facts div {
+    background: white;
+    padding: 30px 15px;
+}
+
+.italy-facts h3 {
+    margin-bottom: 12px;
+}
+.italy-places {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.italy-places h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+.italy-food {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #eee9df;
+}
+
+.italy-food h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.italy-season {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.italy-season h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.italy-duration-btn {
+    background: #172C27;
+    color: white;
+    padding: 14px 30px;
+    border: 1px solid #172C27;
+    cursor: pointer;
+}
+
+.italy-duration-btn:hover,
+.italy-duration-btn.active {
+    background: #B69A70;
+    border-color: #B69A70;
+}
+
+#italy-itinerary-result {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#italy-itinerary-result h3 {
+    margin-bottom: 15px;
+}
+/* =================================
+   ROAMLY - RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .destination-grid,
+    .places-grid,
+    .food-grid,
+    .season-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .destination-grid,
+    .places-grid,
+    .food-grid,
+    .season-grid,
+    .japan-facts,
+    .italy-facts
+    .swiss-facts
+    .uae-facts {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1,
+    .japan-hero h1,
+    .italy-hero h1
+    .swiss-hero h1
+    .uae-hero h1 {
+        font-size: 45px;
+    }
+
+    .destinations h2,
+    .japan-places h2,
+    .italy-places h2,
+    .swiss-places h2 
+    .uae-places h2,
+    .japan-food h2,
+    .italy-food h2,
+    .swiss-food h2,
+    .uae-food h2,
+    .japan-season h2,
+    .italy-season h2,
+    .swiss-season h2,
+    .uae-season h2 {
+        font-size: 32px;
+    }
+
+    .wishlist-item {
+        width: 100%;
+        max-width: 320px;
+    }
+    .footer-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.footer-bottom {
+    flex-direction: column;
+    text-align: center;
+}
+
+.guide-links {
+    flex-direction: column;
+    align-items: center;
+}
+
+.guide-links a {
+    width: 100%;
+    max-width: 320px;
+}
+
+}
+/* SWITZERLAND HERO */
+
+.swiss-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.swiss-hero h1 {
+    font-size: clamp(45px, 7vw, 80px);
+    margin-bottom: 20px;
+}
+
+.swiss-hero p {
+    line-height: 1.8;
+}
+.swiss-guide {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.swiss-guide h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.swiss-guide > p:not(.subtitle) {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.swiss-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.swiss-facts div {
+    background: white;
+    padding: 30px 15px;
+}
+
+.swiss-facts h3 {
+    margin-bottom: 12px;
+}
+.swiss-places {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.swiss-places h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+.swiss-food {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #eee9df;
+}
+
+.swiss-food h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.swiss-season {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.swiss-season h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.swiss-duration-btn {
+    background: #172C27;
+    color: white;
+    padding: 14px 30px;
+    border: 1px solid #172C27;
+    cursor: pointer;
+}
+
+.swiss-duration-btn:hover,
+.swiss-duration-btn.active {
+    background: #B69A70;
+    border-color: #B69A70;
+}
+
+#swiss-itinerary-result {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#swiss-itinerary-result h3 {
+    margin-bottom: 15px;
+}
+.uae-hero {
+    min-height: 75vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.uae-hero h1 {
+    font-size: clamp(45px, 7vw, 80px);
+    margin-bottom: 20px;
+}
+
+.uae-hero p {
+    line-height: 1.8;
+    max-width: 600px;
+}
+.uae-guide {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.uae-guide h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.uae-guide > p:not(.subtitle) {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #666;
+}
+
+.uae-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.uae-facts div {
+    background: white;
+    padding: 30px 15px;
+}
+
+.uae-facts h3 {
+    margin-bottom: 12px;
+}
+.uae-places {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.uae-places h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+.uae-food {
+    padding: 80px 7%;
+    text-align: center;
+    background-color: #eee9df;
+}
+
+.uae-food h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.uae-season {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.uae-season h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.uae-duration-btn {
+    background: #172C27;
+    color: white;
+    padding: 14px 30px;
+    border: 1px solid #172C27;
+    cursor: pointer;
+}
+
+.uae-duration-btn:hover,
+.uae-duration-btn.active {
+    background: #B69A70;
+    border-color: #B69A70;
+}
+
+#uae-itinerary-result {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    text-align: left;
+    line-height: 1.8;
+}
+
+#uae-itinerary-result h3 {
+    margin-bottom: 15px;
+}
+.search-container {
+    margin: 30px auto 40px;
+    max-width: 450px;
+}
+
+#destinationSearch {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #d8d0c3;
+    background: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#destinationSearch:focus {
+    border-color: #B69A70;
+}
+.travel-guides,
+.trip-ideas {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.travel-guides {
+    background: #eee9df;
+}
+
+.travel-guides h2,
+.trip-ideas h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.guide-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.guide-links a {
+    background: white;
+    padding: 22px 28px;
+    color: #172C27;
+    text-decoration: none;
+    border: 1px solid #e8e2d7;
+    transition: 0.3s;
+}
+
+.guide-links a:hover {
+    background: #172C27;
+    color: white;
+}
+.main-footer {
+    background: #172C27;
+    color: #F5F0E7;
+    padding: 60px 7% 25px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.footer-brand h2 {
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p,
+.footer-bottom p {
+    color: #c5c0b5;
+    line-height: 1.8;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #c5c0b5;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #B69A70;
+}
+
+.footer-bottom {
+    border-top: 1px solid #53615b;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
