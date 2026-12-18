@@ -25,9 +25,9 @@ I wanted to build something that makes exploring different destinations interest
 [Explore Roamly](https://killites.github.io/roamly-travel-website/)
 
 **Screenshots**
-![Roamly Homepage](./screenshots/homepage.png)
-![Roamly Homepage](./screenshots/discover.png)
-![Roamly Homepage](./screenshots/japan.png)
+![Roamly Homepage](./homepage.png)
+![Roamly Homepage](./discover.png)
+![Roamly Homepage](./japan.png)
 
 
 **What I Learned**
