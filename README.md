@@ -24,6 +24,12 @@ I wanted to build something that makes exploring different destinations interest
 
 [Explore Roamly](https://killites.github.io/roamly-travel-website/)
 
+**Screenshots**
+![Roamly Homepage](screenshots/homepage.png)
+![Roamly Homepage](screenshots/discover.png)
+![Roamly Homepage](screenshots/japan.png)
+
+
 **What I Learned**
 
 While building Roamly, I got to practise HTML, CSS, and JavaScript and understand how different parts of a website work together.
